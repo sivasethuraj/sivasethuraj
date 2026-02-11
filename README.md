@@ -1,3 +1,11 @@
+<!--[![Siva's GitHub stats](https://github-readme-stats.vercel.app/api?username=sivasethuraj)](https://github.com/anuraghazra/github-readme-stats)
+![sivasethuraj's GitHub stats](https://github-readme-stats.vercel.app/api?username=sivasethuraj&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)
+![sivasethuraj's GitHub stats](https://github-readme-stats.vercel.app/api?username=sivasethuraj&show_icons=true)
+![sivasethuraj's GitHub stats](https://github-readme-stats.vercel.app/api?username=sivasethuraj&commits_year=2026)
+![sivasethuraj's GitHub stats](https://github-readme-stats.vercel.app/api?username=sivasethuraj&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sivasethuraj&size_weight=0.5&count_weight=0.5)
+-->
+
 # 💫 About Me:
 ▶▶ DevOps & AWS Cloud Engineer Fresher 😎<br>▶▶ Specializing in ☸Kubernetes, 🐟Docker, CI/CD, GitOps <br>▶▶ Passionate About Cloud Innovation & Efficiency 🚀
 
@@ -19,6 +27,4 @@
 ![](https://github-contributor-stats.vercel.app/api?username=sivasethuraj&limit=5&theme=codeSTACKr&combine_all_yearly_contributions=true)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=sivasethuraj&icon=2&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[![](https://visitcount.itsvg.in/api?id=sivasethuraj&icon=2&color=0)]
